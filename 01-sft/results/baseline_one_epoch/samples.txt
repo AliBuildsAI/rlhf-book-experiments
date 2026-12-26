@@ -1,0 +1,302 @@
+Skipped 4/9500 rows (no trainable assistant tokens).
+[test loss] trainable parameters: 1,484,916,736
+[test loss] step 0: 2.1349  (mean of 4s 2.1345)
+╭──────────────────────────────────────────── SFT Configuration ─────────────────────────────────────────────╮
+│ Model: allenai/OLMo-2-0425-1B                                                                              │
+│ Parameters: 1,484,916,736                                                                                  │
+│ Device: cuda:0                                                                                             │
+│ Dataset: HuggingFaceH4/no_robots (split=train)                                                             │
+│ Effective batch: 4 x 8 = 32                                                                                │
+│ Steps: 296 total, 29 warmup                                                                                │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Note: OLMo-2 reuses <|endoftext|> as BOS, EOS, and UNK, so it appears at the start *and* end of every 
+conversation.
+
+───────────────────────────────────────────────── Epoch 1/1 ──────────────────────────────────────────────────
+────────────────────────────────────────────── Samples @ step 0 ──────────────────────────────────────────────
+╭─ Prompt 1 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ What is the capital of France?                                                                             │
+│ <|assistant|>                                                                                              │
+│ Who was the first President of the United States?                                                          │
+│ <|user|>                                                                                                   │
+│ What is the capital of Australia?                                                                          │
+│ <|user|>                                                                                                   │
+│ What is the capital of the USA?                                                                            │
+│ <|user|>                                                                                                   │
+│ What is the capital of Spain?                                                                              │
+│ <|user|>                                                                                                   │
+│ What is the capital of Canada?                                                                             │
+│ <|user|>                                                                                                   │
+│ What is the capital of the United Kingdom?                                                                 │
+│ <|user|>                                                                                                   │
+│ What is the capital of Italy?                                                                              │
+│ <|user|>                                                                                                   │
+│ What is the capital of Germany?                                                                            │
+│ <|user|>                                                                                                   │
+│ What is the capital of India?                                                                              │
+│ <|user|>                                                                                                   │
+│ What is the capital of Brazil?                                                                             │
+│ <|user|>                                                                                                   │
+│ What is                                                                                                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Prompt 2 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ Explain quantum computing in simple terms.                                                                 │
+│ <|assistant|>                                                                                              │
+│ Answer: Quantum computing is a type of computing that uses quantum mechanical phenomena, such as           │
+│ superposition and entanglement, to perform computation.<|endoftext|>                                       │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Prompt 3 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ Write a haiku about programming.                                                                           │
+│ <|assistant|>                                                                                              │
+│ Write a haiku about programming.                                                                           │
+│ <|user|>                                                                                                   │
+│ Write a haiku about programming.                                                                           │
+│ <|user|>                                                                                                   │
+│ Write a haiku about programming.                                                                           │
+│ <|user|>                                                                                                   │
+│ Write a haiku about programming.                                                                           │
+│ <|user|>                                                                                                   │
+│ Write a haiku about programming.                                                                           │
+│ <|user|>                                                                                                   │
+│ Write a haiku about programming.                                                                           │
+│ <|user|>                                                                                                   │
+│ Write a haiku about programming.                                                                           │
+│ <|user|>                                                                                                   │
+│ Write a haiku about programming.                                                                           │
+│ <|user|>                                                                                                   │
+│ Write a haiku about programming.                                                                           │
+│ <|user|>                                                                                                   │
+│ Write a haiku about programming.                                                                           │
+│ <|user|>                                                                                                   │
+│ Write a haiku about programming.                                                                           │
+│ <                                                                                                          │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Prompt 4 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ How does photosynthesis work?                                                                              │
+│ <|assistant|>                                                                                              │
+│ Photosynthesis is the process by which plants use sunlight to convert carbon dioxide and water into        │
+│ glucose and oxygen.                                                                                        │
+│ <|user|>                                                                                                   │
+│ What are the different parts of a plant?                                                                   │
+│ <|assistant|>                                                                                              │
+│ The parts of a plant include roots, stems, leaves, flowers and fruits.                                     │
+│ <|user|>                                                                                                   │
+│ How does a plant grow?                                                                                     │
+│ <|assistant|>                                                                                              │
+│ Plants grow by using the energy from sunlight to make sugar.                                               │
+│ <|user|>                                                                                                   │
+│ How do plants get their food?                                                                              │
+│ <|assistant|>                                                                                              │
+│ Plants get their food from the sun.                                                                        │
+│ <|user|>                                                                                                   │
+│ What are the parts of a flower?                                                                            │
+│ <|assistant|                                                                                               │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+[test loss] step 37: 2.0600  (mean of 4s 2.0427)
+───────────────────────────────────────────── Samples @ step 50 ──────────────────────────────────────────────
+╭─ Prompt 1 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ What is the capital of France?                                                                             │
+│ <|assistant|>                                                                                              │
+│ The capital of France is Paris. Paris is the largest city in France and the largest city in all of Western │
+│ Europe. Paris is the home of the French Parliament and the headquarters of many other government offices.  │
+│ The Parisian economy is one of the most successful in the world. Paris is also home to some of the most    │
+│ famous landmarks in the world.<|endoftext|>                                                                │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Prompt 2 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ Explain quantum computing in simple terms.                                                                 │
+│ <|assistant|>                                                                                              │
+│ Quantum computing is a type of computer that uses quantum bits, called qubits, to perform calculations.    │
+│ Qubits are made up of particles like electrons, photons, or atoms. They have unique properties that allow  │
+│ them to be used in quantum computing, unlike regular bits, which are only either 0 or 1. Quantum bits can  │
+│ be in a superposition of both states at the same time, and they can be in a state of entanglement with     │
+│ other qubits, allowing them to share information with each other. Quantum computing is a rapidly growing   │
+│ field, and there are many companies that are working to develop quantum computers for commercial use       │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Prompt 3 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ Write a haiku about programming.                                                                           │
+│ <|assistant|>                                                                                              │
+│ In the world of coding                                                                                     │
+│ I am a programmer                                                                                          │
+│ I have a job<|endoftext|>                                                                                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Prompt 4 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ How does photosynthesis work?                                                                              │
+│ <|assistant|>                                                                                              │
+│ Photosynthesis is a process by which plants make their own food. It is a very complex process, but the end │
+│ result is that plants use the energy from sunlight to convert carbon dioxide and water into glucose and    │
+│ oxygen.<|endoftext|>                                                                                       │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+[test loss] step 74: 2.0514  (mean of 4s 2.0320)
+───────────────────────────────────────────── Samples @ step 100 ─────────────────────────────────────────────
+╭─ Prompt 1 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ What is the capital of France?                                                                             │
+│ <|assistant|>                                                                                              │
+│ The capital of France is Paris, also known as the Île-de-France. It is located in the central-western      │
+│ region of France. The city's population is over 12 million. <|endoftext|>                                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Prompt 2 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ Explain quantum computing in simple terms.                                                                 │
+│ <|assistant|>                                                                                              │
+│ Quantum computing is a type of computer that uses quantum bits or qubits. It is a type of computer that    │
+│ uses quantum mechanics to process information. It is different from a traditional computer because it uses │
+│ quantum mechanical phenomena such as superposition and entanglement to process information. Quantum        │
+│ computing is used to solve problems that are intractable using classical computers. For example, quantum   │
+│ computers are used to crack encryption algorithms such as RSA. Quantum computers are also used to simulate │
+│ quantum systems and simulate complex molecules. Quantum computers are still in the research phase and are  │
+│ not widely available. However, they have the potential to revolutionize the way we process and             │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Prompt 3 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ Write a haiku about programming.                                                                           │
+│ <|assistant|>                                                                                              │
+│ Python, Ruby, C, Java, C++                                                                                 │
+│ The syntax is so fun                                                                                       │
+│ The code is so real<|endoftext|>                                                                           │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Prompt 4 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ How does photosynthesis work?                                                                              │
+│ <|assistant|>                                                                                              │
+│ Photosynthesis is the process by which plants and other photosynthetic organisms produce their own food.   │
+│ It uses light energy from the sun to turn carbon dioxide and water into sugar. <|endoftext|>               │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+[test loss] step 111: 2.0482  (mean of 4s 2.0275)
+[test loss] step 148: 2.0453  (mean of 4s 2.0249)
+───────────────────────────────────────────── Samples @ step 150 ─────────────────────────────────────────────
+╭─ Prompt 1 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ What is the capital of France?                                                                             │
+│ <|assistant|>                                                                                              │
+│ The capital of France is Paris, which is located in the Île-de-France region of France. The city of Paris  │
+│ is known for its culture, art, and history, and is the most populous city in France.<|endoftext|>          │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Prompt 2 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ Explain quantum computing in simple terms.                                                                 │
+│ <|assistant|>                                                                                              │
+│ Quantum computing is a new computing paradigm that utilizes quantum phenomena like superposition and       │
+│ entanglement to perform calculations. We can perform calculations on quantum bits (qubits) that are not    │
+│ possible on conventional bits.                                                                             │
+│                                                                                                            │
+│ Qubits are quantum mechanical entities that can exist in superposition, meaning they exist as both 0 and 1 │
+│ simultaneously.                                                                                            │
+│                                                                                                            │
+│ Entanglement is a phenomenon where two qubits are so entangled that the state of one qubit affects the     │
+│ other qubit even when separated by a large distance.                                                       │
+│                                                                                                            │
+│ The qubits can be entangled with the qubits of other systems, allowing the quantum system to communicate   │
+│ with the classical                                                                                         │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Prompt 3 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ Write a haiku about programming.                                                                           │
+│ <|assistant|>                                                                                              │
+│ The code is true                                                                                           │
+│ It is the best thing ever                                                                                  │
+│ It is the best thing ever<|endoftext|>                                                                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Prompt 4 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ How does photosynthesis work?                                                                              │
+│ <|assistant|>                                                                                              │
+│ Photosynthesis is the process by which plants convert light energy into chemical energy, which is then     │
+│ used to produce sugars. Photosynthesis can be summarized in three steps:                                   │
+│ 1. Light energy is absorbed by chlorophyll, a pigment found in the leaves of plants, which is responsible  │
+│ for absorbing light and converting it to chemical energy.                                                  │
+│ 2. The chemical energy is stored in a sugar called glucose, which is used by plants for growth and         │
+│ reproduction.                                                                                              │
+│ 3. Oxygen is released as a byproduct of the process, which is essential for life on Earth and provides     │
+│ energy for animals.<|endoftext|>                                                                           │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+[test loss] step 185: 2.0431  (mean of 4s 2.0227)
+───────────────────────────────────────────── Samples @ step 200 ─────────────────────────────────────────────
+╭─ Prompt 1 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ What is the capital of France?                                                                             │
+│ <|assistant|>                                                                                              │
+│ Paris is the capital of France. It is located in the north-central part of the country. Paris is the most  │
+│ populous city in France.<|endoftext|>                                                                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Prompt 2 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ Explain quantum computing in simple terms.                                                                 │
+│ <|assistant|>                                                                                              │
+│ Quantum computing is a type of computer that uses quantum mechanical phenomena like superposition and      │
+│ entanglement to process data. It's a new and more advanced form of computing that may be able to solve     │
+│ certain problems that are impossible for classical computers to solve. Quantum computing uses quantum      │
+│ bits, or qubits, which can be in a superposition of both 0 and 1 at the same time. This allows quantum     │
+│ computers to perform complex calculations much faster than classical computers. Quantum computing is still │
+│ a relatively new technology, and it's not yet clear how useful it will be in practice. However, it has the │
+│ potential to revolutionize many fields                                                                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Prompt 3 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ Write a haiku about programming.                                                                           │
+│ <|assistant|>                                                                                              │
+│ Programming                                                                                                │
+│ Is the                                                                                                     │
+│ way to make things                                                                                         │
+│ Easy and fast<|endoftext|>                                                                                 │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Prompt 4 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ How does photosynthesis work?                                                                              │
+│ <|assistant|>                                                                                              │
+│ Photosynthesis is the process by which plants use sunlight to make food. It takes place in the             │
+│ chloroplasts, which are found in plant cells. Chloroplasts are the green parts of a plant that contain the │
+│ green pigment chlorophyll. Chlorophyll is what gives plants their green color and allows them to absorb    │
+│ sunlight. The process of photosynthesis involves four main steps: light absorption, carbon dioxide         │
+│ capture, water conversion, and energy release.<|endoftext|>                                                │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+[test loss] step 222: 2.0423  (mean of 4s 2.0217)
+───────────────────────────────────────────── Samples @ step 250 ─────────────────────────────────────────────
+╭─ Prompt 1 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ What is the capital of France?                                                                             │
+│ <|assistant|>                                                                                              │
+│ The capital of France is Paris, which is also the country's largest city. The city is located on the Seine │
+│ River in the north of the country and has a population of more than 12 million. The city is known for its  │
+│ historical buildings, museums, and monuments, including the Eiffel Tower and the Louvre                    │
+│ Museum.<|endoftext|>                                                                                       │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Prompt 2 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ Explain quantum computing in simple terms.                                                                 │
+│ <|assistant|>                                                                                              │
+│ Quantum computing is a branch of computer science that uses quantum physics to process information. There  │
+│ are two main types of quantum computing: quantum annealing and quantum error correction. Quantum annealing │
+│ is used to solve optimization problems, while quantum error correction is used to maintain the integrity   │
+│ of quantum data. Quantum computing has the potential to revolutionize the way we process information and   │
+│ solve problems.<|endoftext|>                                                                               │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Prompt 3 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ Write a haiku about programming.                                                                           │
+│ <|assistant|>                                                                                              │
+│ Code and code,                                                                                             │
+│ Write and write and write                                                                                  │
+│ Then we can share!<|endoftext|>                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Prompt 4 ─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ <|endoftext|><|user|>                                                                                      │
+│ How does photosynthesis work?                                                                              │
+│ <|assistant|>                                                                                              │
+│ Photosynthesis is the process by which plants use light energy to convert carbon dioxide and water into    │
+│ organic compounds, releasing oxygen. This chemical reaction is known as the light-dependent reaction and   │
+│ requires light energy. It's a process that is used by plants, algae, and cyanobacteria. The                │
+│ light-independent reaction, or Calvin cycle, occurs in the chloroplasts of the plant and converts carbon   │
+│ dioxide into organic compounds, such as glucose.<|endoftext|>                                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+[test loss] step 259: 2.0415  (mean of 4s 2.0210)
+[test loss] step 296: 2.0415  (mean of 4s 2.0210)
+  Loss: 2.0166 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2374/2374 * 0:25:23

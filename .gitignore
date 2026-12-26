@@ -1,0 +1,6 @@
+# Downloaded by setup.sh
+/rlhf-book/
+/runs/
+__pycache__/
+.venv/
+.DS_Store
