@@ -1,0 +1,31 @@
+# Used with the balance_lengths change, which cuts the 8,000 rows down to 4,648 pairs.
+# Nathan's preference_rm.yaml, with one change per line marked "was".
+
+# Model
+model_id: Qwen/Qwen3-0.6B-Base
+freeze_backbone: false
+
+# Dataset
+dataset_name: argilla/ultrafeedback-binarized-preferences-cleaned
+dataset_split: train
+samples: 8000  # was: 5000
+max_length: 512
+
+# Training
+batch_size: 2
+grad_accum_steps: 8
+epochs: 2
+lr: 5.0e-5
+warmup_ratio: 0.1
+lr_scheduler: linear_decay
+val_ratio: 0.1
+eval_interval: 25
+seed: 123
+
+# Hardware
+device: cuda
+device_id: 0
+
+# Logging / demo
+use_wandb: true
+skip_demo: false

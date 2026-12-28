@@ -1,12 +1,13 @@
 # RLHF Book experiments
 
-Small experiments on top of the code in Nathan Lambert's [RLHF Book](https://rlhfbook.com), one folder per chapter. Each one changes a single thing and measures the loss on data the model never trains on.
+Small experiments on top of the code in Nathan Lambert's [RLHF Book](https://rlhfbook.com), one folder per chapter. Each one changes a single thing and tests the result on data the model never trains on.
 
-**All the training code is Nathan's.** This repo only adds configs, a few small changes, a test loss, and the results. If you're learning post-training, start with [his book](https://rlhfbook.com) and [his code](https://github.com/natolambert/rlhf-book).
+**All the training code is Nathan's.** This repo only adds configs, a few small changes, tests on unseen data, and the results. If you're learning post-training, start with [his book](https://rlhfbook.com) and [his code](https://github.com/natolambert/rlhf-book).
 
 | Part | Topic | Write-up |
 |---|---|---|
 | [01-sft](01-sft) | Supervised fine-tuning (chapter 4) | [Five lessons from 15 small SFT runs](https://alibuildsai.github.io/posts/five-lessons-sft/) |
+| [02-reward-models](02-reward-models) | Preference reward models (chapter 5) | [Five lessons from 15 small reward model runs](https://alibuildsai.github.io/posts/five-lessons-reward-models/) |
 
 ## Setup
 
@@ -19,13 +20,19 @@ uvx modal setup      # signs in to Modal
 
 ## How it works
 
-Nathan's files are never edited. [run_with_test_loss.py](run_with_test_loss.py) wraps his training script from the outside:
+Nathan's files are never edited. Both parts wrap his training scripts from the outside.
+
+**Part 1:** [run_with_test_loss.py](run_with_test_loss.py) adds a test loss, and [modal_run.py](modal_run.py) runs it on a cloud GPU.
 
 - It scores 500 unseen No Robots rows before training and every N steps.
 - `--change` swaps one function for a changed version from [01-sft/changes.py](01-sft/changes.py), for example `lora`.
 
-[modal_run.py](modal_run.py) runs that on a cloud GPU.
+**Part 2:** [run.py](02-reward-models/run.py) trains a reward model and then scores it on unseen pairs. [modal_run.py](02-reward-models/modal_run.py) runs several of them at once.
 
 ## Licenses
 
-The code is MIT. The dataset, [No Robots](https://huggingface.co/datasets/HuggingFaceH4/no_robots), is CC BY-NC 4.0 and isn't included here.
+The code is MIT. The datasets aren't included here:
+
+- [No Robots](https://huggingface.co/datasets/HuggingFaceH4/no_robots) (part 1) is CC BY-NC 4.0.
+- [UltraFeedback](https://huggingface.co/datasets/argilla/ultrafeedback-binarized-preferences-cleaned) (part 2) is MIT.
+- [RewardBench](https://huggingface.co/datasets/allenai/reward-bench) (part 2) is ODC-BY.
