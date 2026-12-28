@@ -1,0 +1,2 @@
+{"_time": 0.19, "selection/strategy": "top_per_prompt", "selection/num_pairs": 1000}
+{"_time": 378.79, "test_accuracy": 0.6224412433661866, "selection/strategy": "top_per_prompt"}

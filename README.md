@@ -8,6 +8,7 @@ Small experiments on top of the code in Nathan Lambert's [RLHF Book](https://rlh
 |---|---|---|
 | [01-sft](01-sft) | Supervised fine-tuning (chapter 4) | [Five lessons from 15 small SFT runs](https://alibuildsai.github.io/posts/five-lessons-sft/) |
 | [02-reward-models](02-reward-models) | Preference reward models (chapter 5) | [Five lessons from 15 small reward model runs](https://alibuildsai.github.io/posts/five-lessons-reward-models/) |
+| [03-rejection-sampling](03-rejection-sampling) | Best-of-N and rejection sampling (chapter 9) | [Is the reward model the bottleneck? A cheap test for rejection sampling](https://alibuildsai.github.io/posts/best-of-n-or-training/) |
 
 ## Setup
 
@@ -20,7 +21,7 @@ uvx modal setup      # signs in to Modal
 
 ## How it works
 
-Nathan's files are never edited. Both parts wrap his training scripts from the outside.
+Nathan's files are never edited. Every part wraps his training scripts from the outside.
 
 **Part 1:** [run_with_test_loss.py](run_with_test_loss.py) adds a test loss, and [modal_run.py](modal_run.py) runs it on a cloud GPU.
 
@@ -29,6 +30,8 @@ Nathan's files are never edited. Both parts wrap his training scripts from the o
 
 **Part 2:** [run.py](02-reward-models/run.py) trains a reward model and then scores it on unseen pairs. [modal_run.py](02-reward-models/modal_run.py) runs several of them at once.
 
+**Part 3:** [run.py](03-rejection-sampling/run.py) trains on the picked answers and tests on all of GSM8K's test questions. [modal_run.py](03-rejection-sampling/modal_run.py) runs every step, from writing the answers to testing.
+
 ## Licenses
 
 The code is MIT. The datasets aren't included here:
@@ -36,3 +39,4 @@ The code is MIT. The datasets aren't included here:
 - [No Robots](https://huggingface.co/datasets/HuggingFaceH4/no_robots) (part 1) is CC BY-NC 4.0.
 - [UltraFeedback](https://huggingface.co/datasets/argilla/ultrafeedback-binarized-preferences-cleaned) (part 2) is MIT.
 - [RewardBench](https://huggingface.co/datasets/allenai/reward-bench) (part 2) is ODC-BY.
+- [GSM8K](https://huggingface.co/datasets/openai/gsm8k) (part 3) is MIT.
